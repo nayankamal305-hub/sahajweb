@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karyaloom | Websites and automation for small businesses</title>
+<meta name="description" content="We build fast websites and set up email, WhatsApp and Google automation so small businesses get more customers with less manual work.">
+<style>
+:root{--bg:#0a0b14;--card:#12142199;--line:#ffffff1f;--ink:#f4f5fb;--mute:#a4a8c0;--a:#7c5cff;--b:#22d3ee;--c:#ff6bb5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.45;z-index:-1;animation:float 18s ease-in-out infinite}
+.o1{width:420px;height:420px;background:var(--a);top:-120px;left:-100px}
+.o2{width:380px;height:380px;background:var(--b);top:30%;right:-140px;animation-delay:-6s}
+.o3{width:340px;height:340px;background:var(--c);bottom:-120px;left:25%;animation-delay:-12s;opacity:.3}
+@keyframes float{50%{transform:translate(40px,-50px) scale(1.12)}}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:#0a0b14aa;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;box-shadow:0 10px 30px #7c5cff55;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px #22d3ee55}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.hero{padding:96px 0 70px;text-align:center}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--mute);margin-bottom:24px;background:#ffffff0a}
+h1{font-size:clamp(36px,7vw,72px);line-height:1.05;letter-spacing:-.035em;font-weight:800;max-width:900px;margin:0 auto 22px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b),var(--c));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.sub{max-width:620px;margin:0 auto 34px;color:var(--mute);font-size:18px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:700px;margin:56px auto 0}
+.stat{padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--mute)}
+section{padding:76px 0}
+.tag{color:var(--b);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(28px,4.4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:10px 0 14px}
+.lead{color:var(--mute);max-width:600px;margin-bottom:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--card);backdrop-filter:blur(8px);transition:transform .25s,border-color .25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:#7c5cff88}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,0%),#7c5cff22,transparent 55%);opacity:0;transition:.3s}
+.card:hover::before{opacity:1}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,#7c5cff55,#22d3ee33);margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:8px;letter-spacing:-.01em}
+.card p{color:var(--mute);font-size:15px}
+.card ul{list-style:none;margin-top:14px;font-size:14px;color:var(--mute)}
+.card li::before{content:"✓ ";color:var(--b);font-weight:700}
+.steps{counter-reset:s}
+.step::after{counter-increment:s;content:"0" counter(s);position:absolute;right:22px;top:14px;font-size:46px;font-weight:800;color:#ffffff10}
+.price{font-size:34px;font-weight:800;letter-spacing:-.03em;margin:8px 0}
+.price small{font-size:14px;color:var(--mute);font-weight:400}
+.feat{border-color:#7c5cffaa;background:linear-gradient(160deg,#7c5cff22,#12142199)}
+.note{margin-top:22px;font-size:13px;color:var(--mute)}
+.final{text-align:center;padding:64px 24px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(135deg,#7c5cff33,#22d3ee22)}
+.final p{color:var(--mute);margin:0 auto 28px;max-width:520px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px;text-align:center}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:720px){.links{display:none}.hero{padding:64px 0 40px}.stats{grid-template-columns:1fr}section{padding:54px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;text-align:left}
+.hero-grid h1{margin:0 0 22px;max-width:none}.hero-grid .sub{margin:0 0 30px}.hero-grid .cta{justify-content:flex-start}
+.flow{border:1px solid var(--line);border-radius:24px;background:#121421cc;padding:22px;box-shadow:0 30px 80px #7c5cff33}
+.flow h4{font-size:13px;color:var(--mute);font-weight:600;margin-bottom:14px;display:flex;justify-content:space-between}
+.live{color:#4ade80}.live::before{content:"● ";animation:blink 1.4s infinite}@keyframes blink{50%{opacity:.2}}
+.msg{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:14px;background:#ffffff0a;margin-bottom:10px;opacity:0;transform:translateY(10px);animation:pop .6s forwards;font-size:14px}
+.msg i{font-style:normal;width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#7c5cff66,#22d3ee44)}
+.msg b{display:block;font-size:13px}.msg span{color:var(--mute);font-size:13px}
+.msg:nth-child(2){animation-delay:.4s}.msg:nth-child(3){animation-delay:1.2s}.msg:nth-child(4){animation-delay:2s}.msg:nth-child(5){animation-delay:2.8s}
+@keyframes pop{to{opacity:1;transform:none}}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.tab{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px inherit;cursor:pointer;font-family:inherit}
+.tab.on{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-color:transparent}
+.demo{display:grid;grid-template-columns:320px 1fr;gap:34px;align-items:center}
+.phone{width:300px;margin:auto;border:8px solid #1d2033;border-radius:38px;background:#0d0f1b;overflow:hidden;box-shadow:0 30px 70px #00000088}
+.ph-h{padding:22px 18px;background:linear-gradient(135deg,var(--a),var(--b))}
+.ph-h b{font-size:19px;display:block}.ph-h span{font-size:12px;opacity:.9}
+.ph-b{padding:16px;font-size:13px}
+.ph-b .row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.ph-b .row span:last-child{color:var(--b);font-weight:700}
+.ph-b .wa{margin-top:14px;display:block;text-align:center;padding:11px;border-radius:12px;background:#25d366;color:#04200e;font-weight:700}
+.ph-note{font-size:11px;color:var(--mute);text-align:center;padding:0 0 12px}
+.autos li{margin:10px 0}.autos{list-style:none;color:var(--mute)}.autos b{color:var(--ink)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.calc label{display:block;font-size:14px;color:var(--mute);margin:14px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--a)}
+.calc .out{padding:28px;border-radius:22px;border:1px solid #7c5cff88;background:linear-gradient(160deg,#7c5cff22,#12142199);text-align:center}
+.out b{font-size:50px;letter-spacing:-.03em;display:block;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:26px}
+.toggle button{padding:8px 20px;border:0;border-radius:999px;background:transparent;color:var(--mute);font:600 14px inherit;font-family:inherit;cursor:pointer}
+.toggle button.on{background:linear-gradient(90deg,var(--a),var(--b));color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:30px}
+th,td{padding:12px 10px;text-align:center;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;color:var(--mute)}
+td.y{color:var(--b);font-weight:700}td.n{color:#ffffff33}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:18px;padding:6px 14px;background:var(--card)}table{margin-top:0;min-width:520px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}summary::after{content:"+";color:var(--b);font-size:20px}
+details[open] summary::after{content:"–"}details p{color:var(--mute);margin-top:12px;font-size:15px}
+.wabar{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;display:none}
+.wabar a{display:block;text-align:center;padding:14px;border-radius:999px;background:#25d366;color:#04200e;font-weight:800;box-shadow:0 10px 30px #0008}
+@media(max-width:860px){.hero-grid,.demo,.calc{grid-template-columns:1fr}.hero-grid{text-align:center}.hero-grid .cta{justify-content:center}.wabar{display:block}body{padding-bottom:70px}}
+
+:root{--bg:#f7f3ea;--card:#ffffff;--line:#e3dccb;--ink:#14261d;--mute:#5d6b62;--a:#176b46;--b:#1f8a5b;--c:#f2b632}
+body{background:var(--bg);color:var(--ink)}
+.orb{display:none}
+nav{background:#f7f3eacc;border-bottom:1px solid var(--line)}
+.btn{background:var(--a);color:#fff;box-shadow:0 8px 20px #176b4633}
+.btn:hover{box-shadow:0 12px 26px #176b4644}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.logo span{background:none;color:var(--a)}
+.pill{background:#fff;color:var(--ink)}
+h1 em{background:linear-gradient(transparent 62%,var(--c) 62%);color:var(--ink);-webkit-text-fill-color:var(--ink);animation:none;font-style:normal}
+.stat,.card,.flow,details,.tw,.out{background:#fff;border-color:var(--line);backdrop-filter:none}
+.card::before{background:radial-gradient(circle at var(--x,50%) var(--y,0%),#f2b63222,transparent 55%)}
+.card:hover{border-color:var(--a)}
+.ico{background:#e5f1e8}
+.tag{color:var(--a)}
+.feat{background:#eaf3ec;border-color:var(--a)}
+.flow{box-shadow:0 24px 60px #14261d1f}
+.flow h4{color:var(--mute)}.live{color:var(--a)}
+.msg{background:#f4efe3}.msg i{background:#fff}
+.tab{background:#fff;color:var(--ink);border-color:var(--line)}.tab.on{background:var(--a);color:#fff;border-color:var(--a)}
+.phone{background:#fff;border-color:#14261d}
+.ph-h{background:var(--a);color:#fff}.ph-b .row span:last-child{color:var(--a)}
+.ph-b .wa{background:var(--a);color:#fff}
+.out b{background:none;color:var(--a);-webkit-text-fill-color:var(--a)}
+.toggle{background:#fff}.toggle button{color:var(--ink)}.toggle button.on{background:var(--a);color:#fff}
+td.y{color:var(--a)}td.n{color:#c9c2af}
+details summary::after{color:var(--a)}
+.final{background:var(--a);border:0;color:#fff}.final h2,.final p{color:#fff}.final .btn{background:var(--c);color:#14261d;box-shadow:none}
+.wabar a{background:var(--a);color:#fff}
+.autos b{color:var(--ink)}
+.calc input[type=range]{accent-color:var(--a)}
+.card ul li::before{color:var(--a)}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Karya<span>loom</span></a>
+  <div class="links"><a href="#services">Services</a><a href="#demo">Live demo</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <a class="btn" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20or%20automation." target="_blank" rel="noopener">WhatsApp us</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+ <div>
+  <span class="pill">Websites + email and WhatsApp automation</span>
+  <h1>Your website. <em>Your follow-ups.</em> On autopilot.</h1>
+  <p class="sub">Karyaloom builds fast, phone-first websites and sets up the email, WhatsApp and Google tools behind them, so every enquiry gets an instant reply and no lead goes cold.</p>
+  <div class="cta"><a class="btn" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20a%20free%20demo%20for%20my%20business." target="_blank" rel="noopener">Get your free demo →</a><a class="btn ghost" href="#demo">Try the live demo</a></div>
+ </div>
+ <div class="flow" aria-label="Example of an automated enquiry flow">
+  <h4><span>Example: new enquiry, handled automatically</span><span class="live">Live</span></h4>
+  <div class="msg"><i>📝</i><div><b>Enquiry received</b><span>Website form → saved to your sheet</span></div></div>
+  <div class="msg"><i>💬</i><div><b>Instant WhatsApp reply</b><span>"Thanks! Here are our timings and prices."</span></div></div>
+  <div class="msg"><i>✉️</i><div><b>Email follow-up, next morning</b><span>Offer + booking link, sent for you</span></div></div>
+  <div class="msg"><i>⭐</i><div><b>After the visit</b><span>Polite review request on Google</span></div></div>
+ </div>
+</div></header>
+
+<section id="services"><div class="wrap">
+  <div class="rv"><span class="tag">What we do</span><h2>One team for the site and everything behind it</h2>
+  <p class="lead">For clinics, cafés, salons, gyms, coaching centres, shops and any small business that wants more customers with less manual work.</p></div>
+  <div class="grid">
+    <div class="card rv"><div class="ico">🌐</div><h3>Website design</h3><p>Clean, fast, mobile-first pages with your services, prices and a one-tap WhatsApp button.</p><ul><li>Designed around your business</li><li>Loads fast on 4G</li><li>Basic local SEO</li></ul></div>
+    <div class="card rv"><div class="ico">✉️</div><h3>Email automation</h3><p>Welcome emails, follow-up sequences, reminders and offers that send themselves.</p><ul><li>Lead follow-up</li><li>Appointment reminders</li><li>Offer campaigns</li></ul></div>
+    <div class="card rv"><div class="ico">💬</div><h3>WhatsApp setup</h3><p>Click-to-chat, ready replies and an enquiry log, so no message gets lost.</p><ul><li>WhatsApp Business profile</li><li>Quick-reply templates</li><li>Enquiry tracking sheet</li></ul></div>
+    <div class="card rv"><div class="ico">📍</div><h3>Google and Instagram</h3><p>Business Profile, maps listing and a tidy Instagram page so locals find you first.</p><ul><li>Google Business Profile</li><li>Review request flow</li><li>Instagram basics</li></ul></div>
+    <div class="card rv"><div class="ico">⚙️</div><h3>Custom automation</h3><p>Forms to sheets, daily reports, data entry, reminders. If it repeats daily, we can likely automate it.</p><ul><li>Google Sheets workflows</li><li>Scheduled reports</li><li>Process clean-up</li></ul></div>
+    <div class="card rv"><div class="ico">🛠️</div><h3>Care and updates</h3><p>New prices, new offers, quick fixes. Message us and it gets done.</p><ul><li>Content updates</li><li>Monitoring and fixes</li><li>Monthly check-in</li></ul></div>
+  </div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+  <div class="rv"><span class="tag">Live demo</span><h2>See what your site and automation could look like</h2>
+  <p class="lead">Pick a business type. These are made-up sample businesses to show the idea, not real clients.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="demo rv">
+    <div class="phone"><div class="ph-h"><b id="pn"></b><span id="pt"></span></div><div class="ph-b" id="pr"></div><div class="ph-note">Sample site, fictional business</div></div>
+    <div><h3 style="font-size:24px;margin-bottom:6px" id="dh"></h3><p style="color:var(--mute);margin-bottom:6px">Automations we would set up for this kind of business:</p><ul class="autos" id="da"></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="rv"><span class="tag">Time saved</span><h2>What could automation give back to you?</h2><p class="lead">A rough estimate with your own numbers. It is an illustration, not a promise.</p></div>
+  <div class="calc rv">
+    <div>
+      <label>Enquiries per week: <b id="v1">30</b></label><input type="range" id="r1" min="5" max="200" value="30">
+      <label>Minutes spent per enquiry (reply + follow-up): <b id="v2">10</b></label><input type="range" id="r2" min="2" max="30" value="10">
+    </div>
+    <div class="out"><b id="hrs">5</b><span style="color:var(--mute)">hours per week you could save, at most, if replies and follow-ups are automated</span></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="rv"><span class="tag">Process</span><h2>Demo first. Pay only if you like it.</h2></div>
+  <div class="grid steps" style="margin-top:30px">
+    <div class="card step rv"><h3>Send your details</h3><p>Your business name and area, or your Google Maps link, on WhatsApp. That is enough to start.</p></div>
+    <div class="card step rv"><h3>Review a free demo</h3><p>We build a demo homepage for you. Ask for changes. No payment at this stage.</p></div>
+    <div class="card step rv"><h3>Approve and build</h3><p>Happy with it? We build the full site and connect your domain, Google and WhatsApp.</p></div>
+    <div class="card step rv"><h3>Launch and automate</h3><p>We test on your phone with you, go live, then switch on the email and WhatsApp automation you chose.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="rv"><span class="tag">Pricing</span><h2>Clear packages. No surprises.</h2></div>
+  <div class="toggle"><button class="on" id="bi">India (₹)</button><button id="bu">Abroad ($)</button></div>
+  <div class="grid">
+    <div class="card"><h3>Starter</h3><div class="price"><span class="p" data-i="₹9,999" data-u="$300">₹9,999</span> <small>one time</small></div><p>A complete site to get you online and contactable.</p><ul><li>Up to 5 pages, mobile-first</li><li>WhatsApp and call buttons</li><li>Enquiry form to WhatsApp or email</li><li>Basic Google and local SEO setup</li></ul><br><a class="btn ghost" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20to%20know%20about%20the%20Starter%20package." target="_blank" rel="noopener">Ask about Starter</a></div>
+    <div class="card feat"><h3>Growth <small style="color:var(--b)">· best for ongoing work</small></h3><div class="price"><span class="p" data-i="₹9,999 + ₹7,999" data-u="$300 + $497">₹9,999 + ₹7,999</span> <small>setup + per month</small></div><p>Site plus automation and marketing upkeep.</p><ul><li>Everything in Starter</li><li>Email and WhatsApp automation</li><li>Google profile and Instagram upkeep</li><li>Monthly changes and report</li></ul><br><a class="btn" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20to%20know%20about%20the%20Growth%20package." target="_blank" rel="noopener">Ask about Growth</a></div>
+    <div class="card"><h3>Full</h3><div class="price"><span class="p" data-i="₹9,999 + ₹14,999" data-u="$300 + $897">₹9,999 + ₹14,999</span> <small>setup + per month</small></div><p>We run your online presence end to end.</p><ul><li>Everything in Growth</li><li>Ad campaign management (ad spend paid by you)</li><li>Priority support</li></ul><br><a class="btn ghost" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20to%20know%20about%20the%20Full%20package." target="_blank" rel="noopener">Ask about Full</a></div>
+  </div>
+  <p class="note">Restaurants: Zomato and Swiggy listing management is an add-on at ₹4,999 per month. Domain and hosting costs are billed at actual cost and the domain is registered in your name. Final quote depends on your needs.</p>
+  <h3 style="margin:44px 0 16px" class="rv">Compare packages</h3>
+  <div class="tw rv"><table><tr><th>What is included</th><th>Starter</th><th>Growth</th><th>Full</th></tr>
+  <tr><td>Mobile-first website</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>WhatsApp and call buttons</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>Basic Google setup</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>Email automation</td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>WhatsApp reply templates</td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>Instagram and Google upkeep</td><td class="n">–</td><td class="y">✓</td><td class="y">✓</td></tr>
+  <tr><td>Ad campaign management</td><td class="n">–</td><td class="n">–</td><td class="y">✓</td></tr>
+  <tr><td>Priority support</td><td class="n">–</td><td class="n">–</td><td class="y">✓</td></tr></table></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="rv"><span class="tag">FAQ</span><h2>Questions business owners ask</h2></div>
+  <div style="max-width:780px;margin-top:26px">
+   <details><summary>Is the demo really free?</summary><p>Yes. Send your business name and area on WhatsApp and we prepare a demo homepage. You pay nothing unless you like it and want the full site.</p></details>
+   <details><summary>What do I need to send?</summary><p>Your business name and area, or a Google Maps link. Later we will ask for photos, services, prices, timings and the number customers should call.</p></details>
+   <details><summary>Do I own the website and domain?</summary><p>Yes. The domain is registered in your name and the content is yours.</p></details>
+   <details><summary>Will it show up on Google?</summary><p>We set up the basics Google looks at for local searches: clear titles, your services and area on the page, fast mobile loading and your Business Profile. Nobody can honestly promise the first position.</p></details>
+   <details><summary>What does email and WhatsApp automation actually do?</summary><p>It sends the messages you would otherwise send by hand: replies to new enquiries, reminders, follow-ups and review requests, using templates we write with you. You stay in control of the wording.</p></details>
+   <details><summary>Do you work with clients outside India?</summary><p>Yes. Packages are quoted in USD for clients abroad. Message us with your business and timezone.</p></details>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="final rv">
+  <h2>Tell us about your business. Get a free demo.</h2>
+  <p>Message us your business name and area. We reply the same day, usually within a few hours.</p>
+  <a class="btn" href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20a%20free%20demo%20for%20my%20business." target="_blank" rel="noopener">Message us on WhatsApp →</a>
+</div></div></section>
+
+<footer><div class="wrap">© 2026 Karyaloom · Websites and automation · Pune, India · WhatsApp +91 70331 67496</div></footer>
+<div class="wabar"><a href="https://wa.me/917033167496?text=Hi%20Karyaloom%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20or%20automation." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
+const D={
+ "Clinic":{n:"Greenleaf Family Clinic",t:"Gentle care, same-day slots",r:[["Consultation","₹400"],["Health check-up","₹1,500"],["Dental scaling","₹1,200"]],h:"Clinic website + patient follow-up",a:["<b>Instant WhatsApp reply</b> with timings and a booking link","<b>Reminder email</b> the day before each appointment","<b>Check-up recall</b> message six months later"]},
+ "Café":{n:"Brew & Bite Café",t:"Fresh coffee, open till late",r:[["Cold coffee","₹140"],["Veg sandwich","₹180"],["Brownie","₹120"]],h:"Café website + order and offer messages",a:["<b>WhatsApp menu</b> and one-tap order button","<b>Weekly offer email</b> to regular customers","<b>Review request</b> after each visit"]},
+ "Salon":{n:"Glow Studio Salon",t:"Hair, skin and bridal",r:[["Haircut","₹500"],["Facial","₹1,200"],["Bridal consult","Free"]],h:"Salon website + booking reminders",a:["<b>Slot confirmation</b> on WhatsApp","<b>Reminder</b> two hours before the visit","<b>Rebooking nudge</b> after four weeks"]},
+ "Coaching":{n:"BrightPath Academy",t:"Classes 8 to 12, small batches",r:[["Class 9 Maths","₹1,200/mo"],["Class 10 Science","₹1,500/mo"],["Demo class","Free"]],h:"Coaching website + admission follow-up",a:["<b>Demo class booking</b> with instant confirmation","<b>Fee reminders</b> sent to parents automatically","<b>Monthly progress email</b> template"]}};
+const tabs=document.getElementById('tabs');
+function show(k){const d=D[k];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.textContent===k));
+ pn.textContent=d.n;pt.textContent=d.t;dh.textContent=d.h;
+ pr.innerHTML=d.r.map(x=>'<div class="row"><span>'+x[0]+'</span><span>'+x[1]+'</span></div>').join('')+'<span class="wa">Message us on WhatsApp</span>';
+ da.innerHTML=d.a.map(x=>'<li>'+x+'</li>').join('');}
+Object.keys(D).forEach(k=>{const b=document.createElement('button');b.className='tab';b.textContent=k;b.onclick=()=>show(k);tabs.appendChild(b)});
+show('Clinic');
+function calc(){v1.textContent=r1.value;v2.textContent=r2.value;hrs.textContent=Math.round(r1.value*r2.value/60*10)/10}
+r1.oninput=r2.oninput=calc;calc();
+function cur(u){document.querySelectorAll('.p').forEach(e=>e.textContent=u?e.dataset.u:e.dataset.i);bi.classList.toggle('on',!u);bu.classList.toggle('on',u)}
+bi.onclick=()=>cur(false);bu.onclick=()=>cur(true);
+</script>
+</body></html>
